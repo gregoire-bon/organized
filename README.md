@@ -2,6 +2,10 @@
 
 A command-line component organizer built in C. Manage a collection of typed components through an interactive shell.
 
+> [!WARNING]
+> **To new Epitech students:** do **not** copy this code for your own `organized` project.
+> Epitech's plagiarism detection will flag it and you will get a **-42** (cheating).
+
 ## Build
 
 ```sh
