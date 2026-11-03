@@ -79,7 +79,7 @@ ACTUATOR n°2 - "motor"
 │   └── shell.h         # Data structures (linked list, node) and shell interface
 ├── lib/
 │   ├── my/             # Custom C standard library reimplementations
-│   └── libshell.a      # Pre-built shell library (input parsing, command dispatch)
+│   └── libshell.a      # Pre-built shell library provided by Epitech (not covered by the GPL, see License)
 ├── src/
 │   ├── main.c          # Command handlers (add, del, sort, disp) and entry point
 │   ├── component.c     # Sorting (bubble sort by name, ID, or type)
@@ -87,3 +87,9 @@ ACTUATOR n°2 - "motor"
 │   └── sort_multi.c    # Multi-key sorting with reverse support
 └── Makefile
 ```
+
+## License
+
+All source code in this repository is licensed under the [GNU General Public License v3.0](LICENSE), **except** `lib/libshell.a`.
+
+`lib/libshell.a` is a pre-built library provided by Epitech for this project. It is not my work, it is **not** covered by the GPL, and it is included only so the project can be built.
